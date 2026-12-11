@@ -5,6 +5,7 @@ A modern calculator built with **HTML**, **CSS**, and **JavaScript** featuring a
 ## ✨ Features
 
 
+
 - ➕ Basic Arithmetic Operations
 - 🗑️ AC & DEL Functions
 - 💯 Percentage Support
