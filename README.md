@@ -16,7 +16,6 @@ A modern calculator built with **HTML**, **CSS**, and **JavaScript** featuring a
 ## 🛠️ Built With
 
 
-
 - HTML5
 - CSS3
 - Vanilla JavaScript
