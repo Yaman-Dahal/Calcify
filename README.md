@@ -13,9 +13,7 @@ A modern calculator built with **HTML**, **CSS**, and **JavaScript** featuring a
 - 🎨 Glassmorphism UI
 - ⚡ Smooth Animations
 
-## 🛠️ Built With
-
-
+## 🛠️ Built With these stuff
 
 - HTML5
 - CSS3
